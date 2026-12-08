@@ -1,0 +1,53 @@
+{
+  "name": "n8n-nodes-taros-tarot",
+  "version": "1.0.0",
+  "description": "n8n community node for Taro's Tarot: draw deterministic daily tarot cards, random cards, and look up all 78 Rider-Waite-Smith card meanings.",
+  "keywords": [
+    "n8n-community-node-package",
+    "tarot",
+    "taros-tarot",
+    "daily-card",
+    "tarot-api"
+  ],
+  "license": "MIT",
+  "homepage": "https://tarostarot.com/developers",
+  "author": {
+    "name": "Taro Schenker",
+    "email": "contact@tarostarot.com",
+    "url": "https://tarostarot.com/"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/TaroSchenker/n8n-nodes-taros-tarot.git"
+  },
+  "main": "index.js",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc && node scripts/copy-icons.mjs",
+    "dev": "tsc --watch",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "nodes": [
+      "dist/nodes/TarosTarot/TarosTarot.node.js"
+    ]
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "n8n-workflow": "^1.82.0",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "bugs": {
+    "url": "https://github.com/TaroSchenker/n8n-nodes-taros-tarot/issues"
+  }
+}
