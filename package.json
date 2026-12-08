@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-taros-tarot",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "n8n community node for Taro's Tarot: draw deterministic daily tarot cards, random cards, and look up all 78 Rider-Waite-Smith card meanings.",
   "keywords": [
     "n8n-community-node-package",
@@ -49,5 +49,8 @@
   },
   "bugs": {
     "url": "https://github.com/TaroSchenker/n8n-nodes-taros-tarot/issues"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
   }
 }
